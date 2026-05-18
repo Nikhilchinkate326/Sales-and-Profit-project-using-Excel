@@ -47,6 +47,9 @@ Visual Storytelling with Data
 
 
 
-📌 Conclusion
+# Conclusion
 
 This project demonstrates how Excel can be used to create professional business dashboards and generate actionable insights from raw data.
+
+# Source
+“Inspired by a dataset from online resources, I performed my own analysis and built this dashboard.”
