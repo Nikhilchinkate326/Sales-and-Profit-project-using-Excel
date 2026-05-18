@@ -1,4 +1,4 @@
-Sales Performance & Profit Analysis Dashboard
+# Sales Performance & Profit Analysis Dashboard
 # Project Overview
 
 This project is an interactive Excel dashboard developed to analyze and visualize sales and profit performance across departments, regions, products, and months.
